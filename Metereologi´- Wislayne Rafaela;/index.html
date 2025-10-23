@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão Tempo - WISLAYNE RAFAELA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-app-container">
+        
+        <header class="weather-header">
+            <img src="image_70f1fa.png" alt="Previsão do Tempo da Semana" class="banner-image">
+        </header>
+        
+        <div class="weather-card">
+            
+            <h1 class="app-title">Previsão Tempo</h1>
+
+            <div class="search-section">
+                <label for="city-input">Cidade</label>
+                
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    value="Aracaju" 
+                    placeholder="Digite o nome da cidade"
+                >
+                
+                <button id="search-button">Buscar</button>
+            </div>
+
+            <div class="weather-results">
+                
+                <h2 id="city-display">Tempo Aracaju</h2>
+                
+                <p class="temperature" id="temp-display">26.97 °C</p>
+                
+                <div class="weather-condition">
+                    <span class="weather-icon" id="icon-container">☁️</span> 
+                    <p id="description-display">Nublado</p>
+                </div>
+
+                <p class="humidity" id="humidity-display">Umidade: 65%</p>
+            </div>
+            
+            <div class="footer-info">
+                <p class="data-source-link">
+                    <a href="https://openweathermap.org/current" target="_blank">Current weather data - OpenWeatherMap</a>
+                </p>
+                <p class="signature">Desenvolvido por: WISLAYNE RAFAELA</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

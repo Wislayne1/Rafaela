@@ -1,0 +1,172 @@
+/* Estilos gerais do corpo da página e fundo */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #e9ecef; /* Fundo um pouco mais claro e moderno */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #212529; /* Cor de texto mais escura */
+}
+
+.weather-app-container {
+    width: 100%;
+    max-width: 450px; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* NOVO: Estilo para o Banner/Header */
+.weather-header {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.banner-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); 
+}
+
+/* Estilo principal do Card/Modal (o bloco cinza) */
+.weather-card {
+    background-color: #ffffff; /* Tornei o card branco para contrastar com o fundo */
+    border-radius: 18px; /* Mais arredondado */
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18); /* Sombra mais suave */
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    margin: auto;
+}
+
+/* Título Principal */
+.app-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 0; /* Remove margem superior para ficar mais próximo */
+    margin-bottom: 25px;
+    color: #007bff; /* Destaque em azul */
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 15px;
+}
+
+/* Seção de Busca */
+.search-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e9ecef; 
+}
+
+.search-section label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #495057;
+    text-align: left; /* Alinhado à esquerda como em formulários modernos */
+}
+
+#city-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 10px; /* Mais arredondado */
+    font-size: 16px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    background-color: #f8f9fa; /* Fundo muito claro para o input */
+    text-align: center;
+}
+
+/* Botão Buscar */
+#search-button {
+    background-color: #007bff; /* Azul para o botão principal */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    width: 100%;
+}
+
+#search-button:hover {
+    background-color: #0056b3;
+}
+#search-button:active {
+    transform: scale(0.99);
+}
+
+/* Seção de Resultados */
+.weather-results {
+    margin-top: 10px;
+}
+
+#city-display {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #343a40;
+}
+
+.temperature {
+    font-size: 58px; /* Maior e mais impactante */
+    font-weight: 300;
+    margin: 15px 0;
+    color: #212529;
+}
+
+/* Condição do Tempo (Ícone + Texto) */
+.weather-condition {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.weather-icon {
+    font-size: 45px; 
+    margin-right: 15px;
+}
+
+#description-display {
+    font-size: 20px;
+    font-weight: 600;
+    color: #6c757d;
+}
+
+.humidity {
+    font-size: 18px;
+    color: #6c757d;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* Rodapé (Assinatura e Fonte) */
+.footer-info {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #e9ecef;
+}
+
+.data-source-link {
+    font-size: 11px;
+    color: #adb5bd;
+    margin-bottom: 5px;
+}
+
+.data-source-link a {
+    color: #6c757d;
+    text-decoration: none;
+}
+
+.signature {
+    font-size: 12px;
+    font-weight: bold;
+    color: #343a40;
+}
+  
